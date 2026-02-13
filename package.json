@@ -1,0 +1,34 @@
+{
+  "name": "trigger-light",
+  "displayName": "Trigger.light theme",
+  "description": "The official Trigger.dev light mode theme for Visual Studio Code.",
+  "publisher": "triggerdotdev",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon": "icon.png",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "light",
+    "trigger",
+    "triggerdotdev"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Trigger.light",
+        "uiTheme": "vs-light",
+        "path": "./themes/Trigger.light-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/triggerdotdev/trigger.light"
+  }
+}

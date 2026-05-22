@@ -58,11 +58,11 @@
     "dropdown.listBackground": "#F5F5F7",
     "editor.background": "#FFFFFF",
     "editor.foreground": "#2E2E4B",
-    "editorGroup.border": "#00000000",
+    "editorGroup.border": "#E8E8ED",
 
     // Tabs background
     "editorGroupHeader.tabsBackground": "#F5F5F7",
-    "editorGroupHeader.tabsBorder": "#00000000",
+    "editorGroupHeader.tabsBorder": "#E8E8ED",
     "editorGutter.addedBackground": "#28A745",
     "editorGutter.deletedBackground": "#F43F5E",
     "editorGutter.modifiedBackground": "#6532F5",
@@ -108,8 +108,8 @@
 
     // Editor
     "panel.background": "#FAFAFA",
-    "panel.border": "#00000000",
-    "panel.dropShadow": "#00000012",
+    "panel.border": "#E8E8ED",
+    "panel.dropShadow": "#00000026",
     "panelInput.border": "#E8E8ED",
     "panelTitle.activeBorder": "#E8E8ED",
     "panelTitle.activeForeground": "#2E2E4B",
@@ -172,7 +172,7 @@
     "tab.activeBorder": "#E8E8ED",
     "tab.activeBorderTop": "#6532F5",
     "tab.activeForeground": "#1A1A1A",
-    "tab.border": "#00000000",
+    "tab.border": "#E8E8ED",
     "tab.hoverBackground": "#F8F8FA",
     "tab.inactiveBackground": "#F5F5F7",
     "tab.inactiveForeground": "#404040",

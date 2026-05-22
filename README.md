@@ -2,6 +2,8 @@
 
 A light theme for Visual Studio Code, optimized for readability and easy on the eyes.
 
+![Trigger.light](./trigger-light.png)
+
 The companion to [Trigger.dark](https://github.com/triggerdotdev/trigger.dark).
 
 ---
